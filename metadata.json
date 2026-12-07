@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Customer Stories",
+  "description": "Responsive and interactive customer testimonials showcase featuring verified feedback, outcome metrics, spotlight carousel, filtering, and live review submission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
